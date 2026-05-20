@@ -1,0 +1,1001 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>🇪🇸🇵🇹 西葡深度游 2026 · 攻略手册</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --terra:#B5430C;--terra-light:#E8581A;--sand:#F7F0E3;--sand-dark:#EDE3CC;
+    --olive:#4A5E2A;--azure:#1565A8;--azure-light:#2980D4;--cream:#FDFAF5;
+    --dark:#1C1A17;--mid:#4A453E;--light:#8A8278;--red:#C0392B;
+    --yellow:#D4A017;--green:#2E7D32;--athens:#5B4FCF;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:'Noto Sans SC',sans-serif;background:var(--cream);color:var(--dark);font-size:15px;line-height:1.7}
+  a{color:var(--azure);text-decoration:none}
+  a:hover{text-decoration:underline}
+
+  /* HERO */
+  .hero{background:linear-gradient(135deg,#8B1A00 0%,var(--terra) 40%,#C05020 70%,#8B4513 100%);color:white;padding:52px 24px 44px;text-align:center;position:relative;overflow:hidden}
+  .hero::before{content:'';position:absolute;inset:0;background:url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='%23ffffff' fill-opacity='0.04'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/svg%3E")}
+  .hero-flag{font-size:2.8rem;margin-bottom:10px}
+  .hero h1{font-family:'Playfair Display',serif;font-size:clamp(1.6rem,5vw,2.6rem);letter-spacing:.02em;margin-bottom:8px;text-shadow:0 2px 12px rgba(0,0,0,.3)}
+  .hero-route{font-size:clamp(.75rem,2.5vw,.9rem);opacity:.85;letter-spacing:.08em;margin-bottom:24px;font-weight:300}
+  .hero-meta{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-bottom:28px}
+  .hero-badge{background:rgba(255,255,255,.15);border:1px solid rgba(255,255,255,.25);border-radius:20px;padding:5px 14px;font-size:.82rem;backdrop-filter:blur(4px)}
+  .route-pills{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:4px;font-size:.82rem;font-weight:500}
+  .city-pill{background:rgba(255,255,255,.2);border-radius:12px;padding:4px 10px;white-space:nowrap}
+  .city-pill.h{background:rgba(255,255,255,.35);font-weight:700}
+  .arrow{opacity:.6}
+
+  /* NAV */
+  .sticky-nav{position:sticky;top:0;z-index:100;background:var(--dark);overflow-x:auto;scrollbar-width:none;white-space:nowrap;padding:0 12px;box-shadow:0 2px 12px rgba(0,0,0,.3)}
+  .sticky-nav::-webkit-scrollbar{display:none}
+  .sticky-nav a{display:inline-block;color:rgba(255,255,255,.7);text-decoration:none;padding:11px 14px;font-size:.8rem;font-weight:500;transition:color .2s}
+  .sticky-nav a:hover{color:white}
+
+  /* SECTION */
+  .section{padding:32px 20px;max-width:960px;margin:0 auto}
+  .section+.section{border-top:1px solid var(--sand-dark)}
+  .section-title{font-family:'Playfair Display',serif;font-size:1.4rem;color:var(--terra);margin-bottom:20px;display:flex;align-items:center;gap:10px}
+  .section-title::after{content:'';flex:1;height:1px;background:var(--sand-dark);margin-left:8px}
+
+  /* TABLE */
+  .table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:12px 0 16px;border-radius:10px;box-shadow:0 1px 8px rgba(0,0,0,.07)}
+  table{width:100%;border-collapse:collapse;font-size:.84rem;min-width:420px}
+  th{background:var(--dark);color:white;padding:9px 11px;text-align:left;font-weight:500;font-size:.79rem;letter-spacing:.03em}
+  td{padding:8px 11px;border-bottom:1px solid var(--sand-dark);vertical-align:top}
+  tr:last-child td{border-bottom:none}
+  tr:nth-child(even) td{background:#FDFAF5}
+  tr:hover td{background:#F5EDD8}
+  td strong{color:var(--terra)}
+  .map-link{display:inline-flex;align-items:center;gap:3px;font-size:.75rem;background:#E3F2FD;color:var(--azure);border-radius:6px;padding:2px 7px;margin-left:6px;white-space:nowrap;text-decoration:none}
+  .map-link:hover{background:#BBDEFB;text-decoration:none}
+
+  /* BOOKING */
+  .bk-red td:first-child{border-left:4px solid var(--red)}
+  .bk-yellow td:first-child{border-left:4px solid var(--yellow)}
+  .bk-green td:first-child{border-left:4px solid var(--green)}
+  .urgency-badge{display:inline-block;padding:2px 8px;border-radius:8px;font-size:.75rem;font-weight:700}
+  .urgency-badge.red{background:#FFEBEE;color:var(--red)}
+  .urgency-badge.yellow{background:#FFF8E1;color:#B8860B}
+  .urgency-badge.green{background:#E8F5E9;color:var(--green)}
+
+  /* FLIGHT CARD */
+  .flight-card{background:linear-gradient(135deg,#E8F4FD,#EFF8FF);border:1px solid #90CAF9;border-radius:12px;padding:18px 20px;margin-bottom:16px}
+  .flight-route{display:flex;align-items:center;gap:8px;font-size:1.1rem;font-weight:700;color:var(--azure);margin-bottom:8px;flex-wrap:wrap}
+  .airport-code{background:var(--azure);color:white;padding:3px 9px;border-radius:6px;font-size:.9rem;font-weight:700}
+
+  /* DAY CARDS */
+  .day-card{border:1px solid var(--sand-dark);border-radius:14px;margin-bottom:16px;overflow:hidden;box-shadow:0 2px 8px rgba(0,0,0,.05)}
+  .day-header{display:flex;align-items:center;gap:14px;padding:16px 18px;cursor:pointer;user-select:none;transition:background .2s;background:white}
+  .day-header:hover{background:var(--sand)}
+  .day-num{width:44px;height:44px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.85rem;flex-shrink:0;color:white}
+  .day-num.madrid{background:#C0392B}
+  .day-num.lisbon{background:#2E7D32}
+  .day-num.sintra{background:#1B5E20}
+  .day-num.seville{background:#E65100}
+  .day-num.granada{background:#6A1B9A}
+  .day-num.barcelona{background:#1565C0}
+  .day-num.athens{background:#37474F}
+  .day-info{flex:1}
+  .day-date{font-size:.78rem;color:var(--light);margin-bottom:2px}
+  .day-title{font-weight:700;font-size:.95rem;color:var(--dark)}
+  .day-subtitle{font-size:.8rem;color:var(--mid);margin-top:2px}
+  .day-toggle{font-size:1.2rem;transition:transform .3s;color:var(--light)}
+  .day-toggle.open{transform:rotate(180deg)}
+  .day-body{display:none;padding:0 18px 18px;background:#FDFAF5;border-top:1px solid var(--sand-dark)}
+  .day-body.open{display:block}
+
+  /* MAP ROUTE BOX */
+  .map-route-box{background:linear-gradient(135deg,#E3F2FD,#E8F5E9);border:1px solid #90CAF9;border-radius:10px;padding:12px 16px;margin:14px 0;display:flex;flex-wrap:wrap;align-items:center;gap:10px}
+  .map-route-box .label{font-size:.82rem;font-weight:700;color:var(--dark);flex:1;min-width:160px}
+  .map-btn{display:inline-flex;align-items:center;gap:6px;background:var(--azure);color:white;border-radius:8px;padding:7px 14px;font-size:.82rem;font-weight:600;text-decoration:none;transition:background .2s;white-space:nowrap}
+  .map-btn:hover{background:var(--azure-light);text-decoration:none;color:white}
+  .map-btn.alt{background:var(--olive)}
+  .map-btn.alt:hover{background:#5C8030}
+
+  /* PLAN TABS */
+  .plan-tabs{display:flex;gap:8px;margin:14px 0 10px}
+  .plan-tab{padding:6px 16px;border-radius:20px;font-size:.8rem;font-weight:600;cursor:pointer;border:2px solid transparent;transition:all .2s}
+  .plan-tab.sun{background:#FFF9E6;color:#B8860B;border-color:#F0C040}
+  .plan-tab.sun.active{background:#F0C040;color:white}
+  .plan-tab.rain{background:#EDF3FF;color:var(--azure);border-color:#90CAF9}
+  .plan-tab.rain.active{background:var(--azure-light);color:white}
+  .plan-content{display:none}
+  .plan-content.active{display:block}
+
+  /* BOXES */
+  .tip-box{background:#E8F5E9;border-left:4px solid var(--olive);border-radius:0 8px 8px 0;padding:10px 14px;margin:10px 0;font-size:.85rem;color:#1B3A00}
+  .warn-box{background:#FFF3E0;border-left:4px solid #E65100;border-radius:0 8px 8px 0;padding:10px 14px;margin:10px 0;font-size:.85rem;color:#5D1A00}
+  .info-box{background:#E3F2FD;border-left:4px solid var(--azure);border-radius:0 8px 8px 0;padding:10px 14px;margin:10px 0;font-size:.85rem;color:#0A2A50}
+  .transport-info{background:white;border:1px solid var(--sand-dark);border-radius:10px;padding:12px 14px;margin:12px 0;font-size:.85rem}
+  .transport-info h4{font-size:.8rem;color:var(--terra);margin-bottom:6px;font-weight:700;letter-spacing:.05em;text-transform:uppercase}
+  .sep{height:1px;background:var(--sand-dark);margin:14px 0}
+
+  /* FOOD GRID */
+  .food-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:14px}
+  .food-card{background:white;border:1px solid var(--sand-dark);border-radius:12px;padding:16px;border-top:4px solid var(--terra)}
+  .food-card h4{font-size:.95rem;font-weight:700;margin-bottom:10px}
+  .food-card li{font-size:.83rem;padding:4px 0;border-bottom:1px solid var(--sand);list-style:none}
+  .food-card li:last-child{border-bottom:none}
+  .food-card li::before{content:'◆ ';color:var(--terra);font-size:.65rem}
+
+  /* TIPS */
+  .tips-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:14px}
+  .tip-card{background:white;border:1px solid var(--sand-dark);border-radius:12px;padding:16px}
+  .tip-card h4{font-size:.9rem;font-weight:700;margin-bottom:10px;color:var(--terra)}
+  .tip-card li{font-size:.83rem;margin-bottom:5px;margin-left:16px}
+
+  /* URGENT */
+  .urgent-box{background:linear-gradient(135deg,#FFF3E0,#FFF8F0);border:2px solid #E65100;border-radius:12px;padding:20px;margin-bottom:24px}
+  .urgent-box h3{color:#E65100;font-size:1rem;margin-bottom:12px}
+
+  /* HOTEL */
+  .hotel-city{margin-bottom:24px}
+  .hotel-city h4{font-size:.85rem;font-weight:700;color:var(--terra);text-transform:uppercase;letter-spacing:.08em;margin-bottom:10px;padding-bottom:6px;border-bottom:2px solid var(--terra)}
+
+  /* OVERVIEW */
+  .ov-highlight td{background:#FFF3E0!important;font-weight:500}
+  .ov-highlight td:first-child{border-left:3px solid var(--terra-light)}
+  .ov-new td{background:#E8F5E9!important;font-weight:600}
+  .ov-new td:first-child{border-left:3px solid var(--green)}
+  .ov-last td{background:var(--dark)!important;color:white!important;font-weight:700}
+
+  /* CHECKLIST */
+  .check-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px}
+  .checklist-group h4{font-size:.85rem;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--mid);margin-bottom:8px}
+  .check-item{display:flex;align-items:flex-start;gap:10px;padding:5px 0;font-size:.85rem}
+  .check-item input{margin-top:3px;accent-color:var(--terra);width:15px;height:15px;flex-shrink:0;cursor:pointer}
+  .check-item label{cursor:pointer}
+  .check-item input:checked+label{text-decoration:line-through;color:var(--light)}
+
+  /* BUDGET */
+  .budget-total td{font-weight:700;background:var(--dark)!important;color:white!important}
+
+  footer{text-align:center;padding:28px 20px;background:var(--dark);color:rgba(255,255,255,.5);font-size:.78rem}
+
+  @media(max-width:600px){
+    .hero{padding:36px 16px 32px}
+    .section{padding:24px 14px}
+    .food-grid,.tips-grid{grid-template-columns:1fr}
+    .day-body{padding:0 14px 14px}
+    .map-route-box{flex-direction:column;align-items:flex-start}
+  }
+</style>
+</head>
+<body>
+
+<div class="hero">
+  <div class="hero-flag">🇪🇸 🇵🇹 🇬🇷</div>
+  <h1>西班牙 & 葡萄牙 深度游</h1>
+  <div class="hero-route">Madrid · Lisbon · Sintra · Seville · Granada · Barcelona · Athens · Shanghai · 2026</div>
+  <div class="hero-meta">
+    <span class="hero-badge">📅 6月17日 — 7月1日 · 共14晚</span>
+    <span class="hero-badge">👥 2人同行</span>
+    <span class="hero-badge">💰 人均约€2,500</span>
+    <span class="hero-badge">✈️ 吉祥HO1658 6/30回沪</span>
+  </div>
+  <div class="route-pills">
+    <span class="city-pill">🛬 马德里</span><span class="arrow">→</span>
+    <span class="city-pill">🇵🇹 里斯本</span><span class="arrow">→</span>
+    <span class="city-pill">辛特拉</span><span class="arrow">→</span>
+    <span class="city-pill">塞维利亚</span><span class="arrow">→</span>
+    <span class="city-pill h">🌹 塞维利亚×2</span><span class="arrow">→</span>
+    <span class="city-pill h">🎨 巴塞罗那</span><span class="arrow">→</span>
+    <span class="city-pill">🏛️ 雅典8h</span><span class="arrow">→</span>
+    <span class="city-pill h">🏠 上海</span>
+  </div>
+</div>
+
+<nav class="sticky-nav">
+  <a href="#booking">⚡ 立刻预订</a>
+  <a href="#overview">📋 总览</a>
+  <a href="#days">📅 每日攻略</a>
+  <a href="#hotels">🏨 住宿</a>
+  <a href="#food">🍽️ 必吃</a>
+  <a href="#transport">🚌 交通</a>
+  <a href="#packing">🎒 行李</a>
+  <a href="#tips">⚠️ 注意</a>
+  <a href="#budget">💰 预算</a>
+</nav>
+
+<!-- URGENT -->
+<div class="section" id="booking">
+  <h2 class="section-title">⚡ 立刻预订清单</h2>
+  <div class="urgent-box">
+    <h3>📍 出行还有不到一个月——以下景点必须立即预订！</h3>
+    <div class="table-wrap"><table>
+      <tr><th>紧急度</th><th>景点</th><th>日期</th><th>预订链接</th><th>备注</th></tr>
+      <tr class="bk-red"><td><span class="urgency-badge red">🔴 最紧急</span></td><td><strong>阿尔罕布拉宫 Alhambra</strong></td><td>6月26日</td><td><a href="https://alhambra-patronato.es" target="_blank">alhambra-patronato.es ↗</a></td><td>当天无票！现在可能只剩少量</td></tr>
+      <tr class="bk-red"><td><span class="urgency-badge red">🔴 最紧急</span></td><td><strong>圣家堂 Sagrada Família</strong></td><td>6月28日</td><td><a href="https://sagradafamilia.org" target="_blank">sagradafamilia.org ↗</a></td><td>旺季必须提前，否则排队3h</td></tr>
+      <tr class="bk-yellow"><td><span class="urgency-badge yellow">🟡 尽快</span></td><td><strong>佩纳宫 Pena Palace</strong></td><td>6月21日</td><td><a href="https://parquesdesintra.pt" target="_blank">parquesdesintra.pt ↗</a></td><td>选9:00入场时段</td></tr>
+      <tr class="bk-yellow"><td><span class="urgency-badge yellow">🟡 尽快</span></td><td><strong>雷加莱拉庄园 Regaleira</strong></td><td>6月21日</td><td><a href="https://www.regaleira.pt" target="_blank">regaleira.pt ↗</a></td><td>神秘螺旋水井</td></tr>
+      <tr class="bk-yellow"><td><span class="urgency-badge yellow">🟡 尽快</span></td><td><strong>阿尔卡萨尔 Alcázar 塞维利亚</strong></td><td>6月23日</td><td><a href="https://alcazarsevilla.org" target="_blank">alcazarsevilla.org ↗</a></td><td>常常售罄</td></tr>
+      <tr class="bk-yellow"><td><span class="urgency-badge yellow">🟡 尽快</span></td><td><strong>阿拉伯浴场 Hammam Al Ándalus</strong></td><td>6月26日（备选）</td><td><a href="https://hammamspain.com" target="_blank">hammamspain.com ↗</a></td><td>格拉纳达必体验，需预约</td></tr>
+      <tr class="bk-green"><td><span class="urgency-badge green">🟢 较早</span></td><td><strong>桂尔公园 Park Güell</strong></td><td>6月28日</td><td><a href="https://parkguell.barcelona" target="_blank">parkguell.barcelona ↗</a></td><td>提前一周以上</td></tr>
+      <tr class="bk-green"><td><span class="urgency-badge green">🟢 较早</span></td><td><strong>巴特略之家 Casa Batlló</strong></td><td>6月29日</td><td><a href="https://casabatllo.es" target="_blank">casabatllo.es ↗</a></td><td>提前一周以上</td></tr>
+    </table></div>
+  </div>
+  <div class="flight-card">
+    <div class="flight-route">
+      <span class="airport-code">BCN</span>✈<span class="airport-code" style="background:#5B4FCF">ATH</span><span style="color:#888;font-size:.85rem">8h中转</span><span class="airport-code">PVG</span>
+    </div>
+    <div style="font-size:.85rem;color:var(--mid)">
+      <strong>吉祥航空 HO1658</strong> · <strong>6月30日</strong> 雅典13:45起飞 → <strong>7月1日</strong> 05:05抵达上海浦东<br>
+      BCN→ATH段另购（Aegean/Vueling），选06:00-07:00起飞配合中转
+    </div>
+    <div class="tip-box" style="margin-top:10px">💡 雅典8小时中转 = 白送一个希腊早晨！进城4小时快闪卫城+Monastiraki早餐，详见Day 13</div>
+  </div>
+</div>
+
+<!-- OVERVIEW -->
+<div class="section" id="overview">
+  <h2 class="section-title">🗺️ 行程总览</h2>
+  <div class="table-wrap"><table>
+    <tr><th>日期</th><th>城市</th><th>住宿</th><th>城市间交通</th><th>参考/天/人</th></tr>
+    <tr><td>6/17 周二</td><td>🛬 抵达马德里</td><td>马德里</td><td>—</td><td>€20</td></tr>
+    <tr><td>6/18 周三</td><td>马德里 Madrid</td><td>马德里</td><td>—</td><td>€60–80</td></tr>
+    <tr><td>6/19 周四</td><td>马德里 → 里斯本</td><td>里斯本</td><td>✈️ 廉航1h15m</td><td>€55–75</td></tr>
+    <tr><td>6/20 周五</td><td>里斯本 Lisbon</td><td>里斯本</td><td>—</td><td>€55–75</td></tr>
+    <tr class="ov-highlight"><td>6/21 周六</td><td>🏰 辛特拉全天 Sintra</td><td>里斯本</td><td>🚆 火车40min</td><td>€55–70</td></tr>
+    <tr class="ov-highlight"><td>6/22 周日</td><td>里斯本Day2 + ✈️ → 塞维利亚</td><td>塞维利亚</td><td>✈️ Ryanair/TAP 1h05m</td><td>€60–80</td></tr>
+    <tr><td>6/23 周一</td><td>塞维利亚 Seville</td><td>塞维利亚</td><td>—</td><td>€70–90</td></tr>
+    <tr class="ov-new"><td>6/24 周二</td><td>✨ 塞维利亚 Day 2（新增）</td><td>塞维利亚</td><td>—</td><td>€55–70</td></tr>
+    <tr><td>6/25 周三</td><td>塞维利亚上午 → 格拉纳达</td><td>格拉纳达</td><td>🚌 大巴3h</td><td>€50–65</td></tr>
+    <tr class="ov-highlight"><td>6/26 周四</td><td>🏯 格拉纳达 · 阿尔罕布拉</td><td>格拉纳达</td><td>—</td><td>€65–85</td></tr>
+    <tr><td>6/27 周五</td><td>格拉纳达 → 巴塞罗那</td><td>巴塞罗那</td><td>✈️ 廉航1.5h</td><td>€55–75</td></tr>
+    <tr><td>6/28 周六</td><td>⛪ 巴塞罗那 Day 1（高迪）</td><td>巴塞罗那</td><td>—</td><td>€75–95</td></tr>
+    <tr><td>6/29 周日</td><td>🏖️ 巴塞罗那 Day 2</td><td>巴塞罗那</td><td>—</td><td>€70–90</td></tr>
+    <tr class="ov-highlight"><td>6/30 周一</td><td>✈️ BCN → 雅典8h → 上海</td><td>飞机上</td><td>吉祥HO1658</td><td>—</td></tr>
+    <tr class="ov-last"><td>7/1 周二</td><td>🏠 抵达上海浦东 05:05</td><td>到家！</td><td>—</td><td>—</td></tr>
+  </table></div>
+</div>
+
+<!-- DAYS -->
+<div class="section" id="days">
+  <h2 class="section-title">📅 每日详细攻略</h2>
+  <p style="font-size:.82rem;color:var(--light);margin-bottom:16px">点击展开每天 · ☀️晴天 / 🌧️雨天两套方案 · 📍地图按钮直接导航</p>
+
+  <!-- DAY 0 -->
+  <div class="day-card">
+    <div class="day-header" onclick="toggleDay(this)">
+      <div class="day-num madrid">D0</div>
+      <div class="day-info"><div class="day-date">6月17日 周二</div><div class="day-title">✈️ 抵达马德里 / Arrive Madrid</div><div class="day-subtitle">14:00落地 · 轻松入住 · 索尔广场初探</div></div>
+      <div class="day-toggle">▼</div>
+    </div>
+    <div class="day-body">
+      <div class="map-route-box">
+        <div class="label">📍 今日路线：机场 → 索尔广场 → 格兰大道</div>
+        <a class="map-btn" href="https://www.google.com/maps/dir/Aeropuerto+Adolfo+Suárez+Madrid-Barajas/Puerta+del+Sol+Madrid/Mercado+de+San+Miguel+Madrid/Gran+Via+Madrid" target="_blank">🗺️ 在Google Maps中打开</a>
+      </div>
+      <div class="transport-info"><h4>🛬 机场→市区（T4落地）</h4>
+        <table><tr><th>方式</th><th>时间</th><th>费用</th></tr>
+        <tr><td><strong>机场大巴 Exprés Aeropuerto</strong> ⭐ <a class="map-link" href="https://maps.google.com/?q=Exprés+Aeropuerto+Madrid" target="_blank">📍</a></td><td>40min</td><td>€5</td></tr>
+        <tr><td>地铁8号线→换乘</td><td>50min</td><td>€5</td></tr>
+        <tr><td>出租车/Uber</td><td>30min</td><td>€30–35</td></tr></table>
+      </div>
+      <div class="table-wrap"><table>
+        <tr><th>时间</th><th>活动</th><th>费用</th><th>备注</th></tr>
+        <tr><td>14:00</td><td>入住酒店</td><td>€5 交通</td><td>先放好行李休息</td></tr>
+        <tr><td>15:30</td><td><strong>索尔广场 Puerta del Sol</strong> <a class="map-link" href="https://maps.google.com/?q=Puerta+del+Sol+Madrid" target="_blank">📍</a></td><td>免费</td><td>马德里心脏，地标打卡</td></tr>
+        <tr><td>19:30</td><td><strong>Mercado de San Miguel</strong> <a class="map-link" href="https://maps.google.com/?q=Mercado+de+San+Miguel+Madrid" target="_blank">📍</a></td><td>€15–20</td><td>各种Tapas入门</td></tr>
+        <tr><td>21:00</td><td><strong>格兰大道 Gran Vía</strong> 夜游 <a class="map-link" href="https://maps.google.com/?q=Gran+Via+Madrid" target="_blank">📍</a></td><td>免费</td><td>华灯初上，感受马德里夜晚</td></tr>
+      </table></div>
+    </div>
+  </div>
+
+  <!-- DAY 1 -->
+  <div class="day-card">
+    <div class="day-header" onclick="toggleDay(this)">
+      <div class="day-num madrid">D1</div>
+      <div class="day-info"><div class="day-date">6月18日 周三</div><div class="day-title">🎨 马德里全天 / Madrid Full Day</div><div class="day-subtitle">普拉多 · 丽池公园 · 索菲亚王后 · 圣米格尔</div></div>
+      <div class="day-toggle">▼</div>
+    </div>
+    <div class="day-body">
+      <div class="map-route-box">
+        <div class="label">📍 今日路线：丽池公园 → 普拉多 → 西贝莱斯 → 索菲亚王后 → 圣米格尔 → 马约尔广场</div>
+        <a class="map-btn" href="https://www.google.com/maps/dir/Parque+del+Retiro+Madrid/Museo+del+Prado+Madrid/Fuente+de+Cibeles+Madrid/Museo+Reina+Sofia+Madrid/Mercado+de+San+Miguel+Madrid/Plaza+Mayor+Madrid" target="_blank">🗺️ 全天路线地图</a>
+      </div>
+      <div class="plan-tabs">
+        <div class="plan-tab sun active" onclick="switchPlan(this,'sun','d1')">☀️ 方案A 晴天</div>
+        <div class="plan-tab rain" onclick="switchPlan(this,'rain','d1')">🌧️ 方案B 雨天</div>
+      </div>
+      <div class="plan-content active" id="d1-sun">
+        <div class="table-wrap"><table>
+          <tr><th>时间</th><th>景点</th><th>需预约</th><th>价格</th><th>时长</th></tr>
+          <tr><td>09:00</td><td><strong>丽池公园 Retiro</strong> <a class="map-link" href="https://maps.google.com/?q=Parque+del+Retiro+Madrid" target="_blank">📍</a></td><td>否</td><td>免费</td><td>1.5h</td></tr>
+          <tr><td>10:45</td><td><strong>普拉多博物馆 Prado</strong> <a class="map-link" href="https://maps.google.com/?q=Museo+del+Prado+Madrid" target="_blank">📍</a></td><td>建议提前</td><td>€15（18:00后免费）</td><td>2.5h</td></tr>
+          <tr><td>15:00</td><td><strong>西贝莱斯→格兰大道</strong> <a class="map-link" href="https://maps.google.com/?q=Fuente+de+Cibeles+Madrid" target="_blank">📍</a></td><td>否</td><td>免费</td><td>1.5h步行</td></tr>
+          <tr><td>16:30</td><td><strong>索菲亚王后博物馆 Reina Sofía</strong> <a class="map-link" href="https://maps.google.com/?q=Museo+Reina+Sofia+Madrid" target="_blank">📍</a></td><td>否</td><td>€12（周一/三-六19-21点免费）</td><td>1.5–2h</td></tr>
+          <tr><td>19:00</td><td><strong>圣米格尔市场</strong> <a class="map-link" href="https://maps.google.com/?q=Mercado+de+San+Miguel+Madrid" target="_blank">📍</a></td><td>否</td><td>€15–20消费</td><td>1.5h</td></tr>
+          <tr><td>20:30</td><td><strong>马约尔广场 Plaza Mayor</strong> <a class="map-link" href="https://maps.google.com/?q=Plaza+Mayor+Madrid" target="_blank">📍</a></td><td>否</td><td>免费</td><td>30min</td></tr>
+          <tr><td>21:00</td><td>晚餐</td><td>—</td><td>€20–30</td><td>—</td></tr>
+        </table></div>
+      </div>
+      <div class="plan-content" id="d1-rain">
+        <div class="table-wrap"><table>
+          <tr><th>时间</th><th>景点</th><th>价格</th><th>时长</th></tr>
+          <tr><td>09:30</td><td><strong>普拉多博物馆</strong>（细看）<a class="map-link" href="https://maps.google.com/?q=Museo+del+Prado+Madrid" target="_blank">📍</a></td><td>€15</td><td>3.5h</td></tr>
+          <tr><td>14:30</td><td><strong>提森-博内米萨博物馆 Thyssen</strong> <a class="map-link" href="https://maps.google.com/?q=Thyssen-Bornemisza+Museum+Madrid" target="_blank">📍</a></td><td>€13</td><td>2.5h</td></tr>
+          <tr><td>17:00</td><td>El Corte Inglés 购物（Callao） <a class="map-link" href="https://maps.google.com/?q=El+Corte+Inglés+Callao+Madrid" target="_blank">📍</a></td><td>免费逛</td><td>1.5h</td></tr>
+          <tr><td>18:30</td><td><strong>马拉萨尼亚区 Malasaña</strong> bar hopping <a class="map-link" href="https://maps.google.com/?q=Malasaña+Madrid" target="_blank">📍</a></td><td>€10–15</td><td>2h</td></tr>
+          <tr><td>21:00</td><td>晚餐</td><td>€20–30</td><td>—</td></tr>
+        </table></div>
+      </div>
+      <div class="sep"></div>
+      <strong>🍽️ 餐厅推荐</strong>
+      <div class="table-wrap"><table>
+        <tr><th>餐厅</th><th>特色</th><th>人均</th></tr>
+        <tr><td><strong>Sobrino de Botín</strong> <a class="map-link" href="https://maps.google.com/?q=Sobrino+de+Botin+Madrid" target="_blank">📍</a></td><td>世界最古老餐厅(1725年)，烤乳猪</td><td>€30–40</td></tr>
+        <tr><td><strong>La Casa del Abuelo</strong> <a class="map-link" href="https://maps.google.com/?q=La+Casa+del+Abuelo+Madrid" target="_blank">📍</a></td><td>蒜香大虾 gambas al ajillo</td><td>€15–20</td></tr>
+        <tr><td><strong>Chocolatería San Ginés</strong> <a class="map-link" href="https://maps.google.com/?q=Chocolateria+San+Gines+Madrid" target="_blank">📍</a></td><td>吉拿棒+热巧克力，24小时营业</td><td>€5–8</td></tr>
+      </table></div>
+    </div>
+  </div>
+
+  <!-- DAY 2 -->
+  <div class="day-card">
+    <div class="day-header" onclick="toggleDay(this)">
+      <div class="day-num madrid">D2</div>
+      <div class="day-info"><div class="day-date">6月19日 周四</div><div class="day-title">🏰 马德里上午 → ✈️ 里斯本</div><div class="day-subtitle">王宫 · 飞里斯本 · Alfama初探 · Fado晚餐</div></div>
+      <div class="day-toggle">▼</div>
+    </div>
+    <div class="day-body">
+      <div class="map-route-box">
+        <div class="label">📍 上午路线：王宫 → 东方广场</div>
+        <a class="map-btn" href="https://www.google.com/maps/dir/Palacio+Real+Madrid/Plaza+de+Oriente+Madrid" target="_blank">🗺️ 马德里上午路线</a>
+        <a class="map-btn alt" href="https://www.google.com/maps/dir/Alfama+Lisboa/Castelo+de+São+Jorge+Lisboa" target="_blank">🗺️ 里斯本傍晚路线</a>
+      </div>
+      <div class="table-wrap"><table>
+        <tr><th>时间</th><th>景点</th><th>价格</th><th>备注</th></tr>
+        <tr><td>09:00</td><td><strong>王宫 Palacio Real</strong> <a class="map-link" href="https://maps.google.com/?q=Palacio+Real+Madrid" target="_blank">📍</a></td><td>€15</td><td>建议提前网购，2–2.5h</td></tr>
+        <tr><td>11:30</td><td><strong>东方广场 Plaza de Oriente</strong> <a class="map-link" href="https://maps.google.com/?q=Plaza+de+Oriente+Madrid" target="_blank">📍</a></td><td>免费</td><td>30min，拍照打卡</td></tr>
+        <tr><td>12:30</td><td>取行李→打车去机场</td><td>—</td><td>T4航站楼出发</td></tr>
+      </table></div>
+      <div class="transport-info"><h4>✈️ 马德里→里斯本</h4>
+        <table><tr><th>方式</th><th>时长</th><th>费用</th><th>推荐</th></tr>
+        <tr><td><strong>Vueling/Iberia 廉航</strong></td><td>1h15m</td><td>€45–80</td><td>⭐⭐⭐⭐⭐</td></tr>
+        <tr><td>ALSA大巴（备选）</td><td>6h</td><td>€25–35</td><td>⭐⭐</td></tr></table>
+      </div>
+      <div class="info-box">🎵 <strong>Fado晚餐推荐：</strong> <a href="https://maps.google.com/?q=Tasca+do+Chico+Lisboa" target="_blank">Tasca do Chico📍</a>（必须提前预约）· <a href="https://maps.google.com/?q=A+Baiuca+Lisboa" target="_blank">A Baiuca📍</a></div>
+    </div>
+  </div>
+
+  <!-- DAY 3 -->
+  <div class="day-card">
+    <div class="day-header" onclick="toggleDay(this)">
+      <div class="day-num lisbon">D3</div>
+      <div class="day-info"><div class="day-date">6月20日 周五</div><div class="day-title">🗼 里斯本城区 / Lisbon Full Day</div><div class="day-subtitle">贝伦塔 · 热罗尼莫斯 · 原版蛋挞 · LX Factory · 观景台日落</div></div>
+      <div class="day-toggle">▼</div>
+    </div>
+    <div class="day-body">
+      <div class="map-route-box">
+        <div class="label">📍 今日路线：贝伦塔 → 热罗尼莫斯 → Pastéis → LX Factory → Chiado → 观景台</div>
+        <a class="map-btn" href="https://www.google.com/maps/dir/Torre+de+Belém+Lisboa/Mosteiro+dos+Jerónimos+Lisboa/Pastéis+de+Belém+Lisboa/LX+Factory+Lisboa/Chiado+Lisboa/Miradouro+de+São+Pedro+de+Alcântara+Lisboa" target="_blank">🗺️ 全天路线地图</a>
+      </div>
+      <div class="plan-tabs">
+        <div class="plan-tab sun active" onclick="switchPlan(this,'sun','d3')">☀️ 方案A 经典里斯本</div>
+        <div class="plan-tab rain" onclick="switchPlan(this,'rain','d3')">🌧️ 方案B 雨天</div>
+      </div>
+      <div class="plan-content active" id="d3-sun">
+        <div class="table-wrap"><table>
+          <tr><th>时间</th><th>景点</th><th>需预约</th><th>价格</th><th>时长</th></tr>
+          <tr><td>09:00</td><td>乘15E电车→贝伦区 <a class="map-link" href="https://maps.google.com/?q=Belém+Lisboa" target="_blank">📍</a></td><td>—</td><td>€1.85</td><td>30min车程，不要坐28路！</td></tr>
+          <tr><td>09:45</td><td><strong>贝伦塔 Torre de Belém</strong> <a class="map-link" href="https://maps.google.com/?q=Torre+de+Belém+Lisboa" target="_blank">📍</a></td><td>否（会排队）</td><td>€6</td><td>1–1.5h</td></tr>
+          <tr><td>11:15</td><td><strong>热罗尼莫斯修道院 Jerónimos</strong> <a class="map-link" href="https://maps.google.com/?q=Mosteiro+dos+Jerónimos+Lisboa" target="_blank">📍</a></td><td>建议提前</td><td>€10（周日10点前免费）</td><td>1–1.5h</td></tr>
+          <tr><td>12:30</td><td><strong>Pastéis de Belém 原版蛋挞</strong> <a class="map-link" href="https://maps.google.com/?q=Pastéis+de+Belém+Lisboa" target="_blank">📍</a></td><td>否</td><td>€1.5/个</td><td>1h</td></tr>
+          <tr><td>15:00</td><td><strong>LX Factory</strong> <a class="map-link" href="https://maps.google.com/?q=LX+Factory+Lisboa" target="_blank">📍</a></td><td>否</td><td>免费</td><td>1.5h</td></tr>
+          <tr><td>17:00</td><td><strong>Chiado + Bairro Alto</strong> <a class="map-link" href="https://maps.google.com/?q=Chiado+Lisboa" target="_blank">📍</a></td><td>否</td><td>免费</td><td>1.5h</td></tr>
+          <tr><td>18:30</td><td><strong>圣佩德罗观景台（日落！）</strong> <a class="map-link" href="https://maps.google.com/?q=Miradouro+de+São+Pedro+de+Alcântara+Lisboa" target="_blank">📍</a></td><td>否</td><td>免费</td><td>1h</td></tr>
+        </table></div>
+      </div>
+      <div class="plan-content" id="d3-rain">
+        <div class="table-wrap"><table>
+          <tr><th>时间</th><th>景点</th><th>价格</th><th>时长</th></tr>
+          <tr><td>09:30</td><td><strong>国家瓷砖博物馆 Azulejo</strong> <a class="map-link" href="https://maps.google.com/?q=Museu+do+Azulejo+Lisboa" target="_blank">📍</a></td><td>€5</td><td>2.5h</td></tr>
+          <tr><td>12:00</td><td><strong>Time Out Market 午餐</strong> <a class="map-link" href="https://maps.google.com/?q=Time+Out+Market+Lisboa" target="_blank">📍</a></td><td>€12–18</td><td>1.5h</td></tr>
+          <tr><td>13:30</td><td>Alfama 漫步 <a class="map-link" href="https://maps.google.com/?q=Alfama+Lisboa" target="_blank">📍</a></td><td>免费</td><td>2h</td></tr>
+          <tr><td>15:30</td><td><strong>圣乔治城堡 São Jorge</strong> <a class="map-link" href="https://maps.google.com/?q=Castelo+de+São+Jorge+Lisboa" target="_blank">📍</a></td><td>€15</td><td>2h</td></tr>
+        </table></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- DAY 4 -->
+  <div class="day-card">
+    <div class="day-header" onclick="toggleDay(this)">
+      <div class="day-num sintra">D4</div>
+      <div class="day-info"><div class="day-date">6月21日 周六</div><div class="day-title">🏰 辛特拉完整一天 / Sintra Full Day</div><div class="day-subtitle">佩纳宫 · 摩尔城堡 · 雷加莱拉庄园（神秘螺旋水井）</div></div>
+      <div class="day-toggle">▼</div>
+    </div>
+    <div class="day-body">
+      <div class="map-route-box">
+        <div class="label">📍 今日路线：佩纳宫 → 摩尔城堡 → 辛特拉镇 → 雷加莱拉庄园</div>
+        <a class="map-btn" href="https://www.google.com/maps/dir/Palácio+da+Pena+Sintra/Castelo+dos+Mouros+Sintra/Sintra+Vila/Quinta+da+Regaleira+Sintra" target="_blank">🗺️ 辛特拉全天路线</a>
+      </div>
+      <div class="tip-box">🚆 从里斯本Rossio站出发，每30min一班，40分钟到辛特拉，€2.30单程。<strong>周六人很多，7:30出发！</strong></div>
+      <div class="table-wrap"><table>
+        <tr><th>时间</th><th>景点</th><th>需预约</th><th>价格</th><th>时长</th><th>备注</th></tr>
+        <tr><td>07:30</td><td>Rossio站出发</td><td>否</td><td>€2.30</td><td>40min</td><td>早去避开人潮！</td></tr>
+        <tr><td>08:15</td><td>434路巴士上山 <a class="map-link" href="https://maps.google.com/?q=Sintra+train+station" target="_blank">📍</a></td><td>—</td><td>€6.90/天</td><td>15min</td><td>无限乘434/435</td></tr>
+        <tr><td>08:30</td><td><strong>佩纳宫 Palácio da Pena</strong> <a class="map-link" href="https://maps.google.com/?q=Palácio+da+Pena+Sintra" target="_blank">📍</a></td><td>⚡ 必须！</td><td>€14</td><td>2h</td><td>选9:00时段</td></tr>
+        <tr><td>10:30</td><td><strong>摩尔城堡 Castelo dos Mouros</strong> <a class="map-link" href="https://maps.google.com/?q=Castelo+dos+Mouros+Sintra" target="_blank">📍</a></td><td>建议</td><td>€8</td><td>1h</td><td>城墙俯瞰全景</td></tr>
+        <tr><td>11:30</td><td>辛特拉镇午餐 <a class="map-link" href="https://maps.google.com/?q=Sintra+Vila" target="_blank">📍</a></td><td>—</td><td>€12–15</td><td>1h</td><td>必吃Travesseiro€2、Queijadas</td></tr>
+        <tr><td>13:00</td><td><strong>雷加莱拉庄园 Quinta da Regaleira</strong> <a class="map-link" href="https://maps.google.com/?q=Quinta+da+Regaleira+Sintra" target="_blank">📍</a></td><td>建议提前</td><td>€10</td><td>2h</td><td>⭐ 9层螺旋地下水井，全程最独特！</td></tr>
+        <tr><td>16:30</td><td>火车返回里斯本</td><td>—</td><td>€2.30</td><td>40min</td><td>不赶不慌</td></tr>
+      </table></div>
+    </div>
+  </div>
+
+  <!-- DAY 5 -->
+  <div class="day-card">
+    <div class="day-header" onclick="toggleDay(this)">
+      <div class="day-num lisbon">D5</div>
+      <div class="day-info"><div class="day-date">6月22日 周日</div><div class="day-title">🛍️ 里斯本Day2 + ✈️ → 塞维利亚</div><div class="day-subtitle">LX Factory周日市集（最热闹！）· 下午直飞塞维利亚</div></div>
+      <div class="day-toggle">▼</div>
+    </div>
+    <div class="day-body">
+      <div class="map-route-box">
+        <div class="label">📍 里斯本上午：LX Factory → Mouraria</div>
+        <a class="map-btn" href="https://www.google.com/maps/dir/LX+Factory+Lisboa/Mouraria+Lisboa" target="_blank">🗺️ 里斯本上午路线</a>
+      </div>
+      <div class="tip-box">💡 <strong>周日是LX Factory最热闹的时候！</strong> 设计师市集+古着+手工皮具。下午15:00出发去机场。</div>
+      <div class="table-wrap"><table>
+        <tr><th>时间</th><th>活动</th><th>价格</th><th>备注</th></tr>
+        <tr><td>09:00</td><td><strong>LX Factory 周日市集</strong> <a class="map-link" href="https://maps.google.com/?q=LX+Factory+Lisboa" target="_blank">📍</a></td><td>免费入场</td><td>周日最精彩！</td></tr>
+        <tr><td>11:00</td><td><strong>莫拉里亚区 Mouraria</strong> <a class="map-link" href="https://maps.google.com/?q=Mouraria+Lisboa" target="_blank">📍</a></td><td>免费</td><td>比Alfama更本地的摩尔人老社区</td></tr>
+        <tr><td>12:30</td><td>最后的葡式午餐</td><td>€15–20</td><td>必点海鲜饭或烤沙丁鱼，和里斯本道别！</td></tr>
+        <tr><td>15:00</td><td>打车去里斯本机场（LIS）</td><td>€15–20</td><td>市区→机场约20min</td></tr>
+      </table></div>
+      <div class="transport-info"><h4>✈️ 里斯本(LIS) → 塞维利亚(SVQ) · 直飞1h05m</h4>
+        <table><tr><th>航空</th><th>时长</th><th>费用/人</th><th>班次</th></tr>
+        <tr><td><strong>Ryanair ⭐ 最便宜</strong></td><td>1h05m</td><td>€20–50</td><td>每周3班</td></tr>
+        <tr><td><strong>TAP Portugal ⭐ 班次最多</strong></td><td>1h05m</td><td>€40–80</td><td>每天3–4班</td></tr>
+        <tr><td><s>大巴（不推荐）</s></td><td><s>6–7小时</s></td><td><s>€25–35</s></td><td><s>半天没了</s></td></tr></table>
+        塞维利亚机场→市区打车约€15，或EA巴士€4
+      </div>
+      <div class="map-route-box" style="margin-top:12px">
+        <div class="label">📍 抵达塞维利亚傍晚路线</div>
+        <a class="map-btn" href="https://www.google.com/maps/dir/Seville+Airport/Barrio+Santa+Cruz+Sevilla" target="_blank">🗺️ 机场→圣十字区</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- DAY 6 -->
+  <div class="day-card">
+    <div class="day-header" onclick="toggleDay(this)">
+      <div class="day-num seville">D6</div>
+      <div class="day-info"><div class="day-date">6月23日 周一</div><div class="day-title">🌹 塞维利亚全天 / Seville Full Day</div><div class="day-subtitle">阿尔卡萨尔 · 大教堂+吉拉达塔 · 西班牙广场 · 弗拉明戈</div></div>
+      <div class="day-toggle">▼</div>
+    </div>
+    <div class="day-body">
+      <div class="map-route-box">
+        <div class="label">📍 今日路线：阿尔卡萨尔 → 大教堂 → 西班牙广场 → 河岸 → 弗拉明戈</div>
+        <a class="map-btn" href="https://www.google.com/maps/dir/Real+Alcázar+Sevilla/Catedral+de+Sevilla/Plaza+de+España+Sevilla/Guadalquivir+River+Sevilla/Triana+Sevilla" target="_blank">🗺️ 全天路线地图</a>
+      </div>
+      <div class="warn-box">⚠️ 6月塞维利亚最高气温38–42°C！中午13:30–16:30必须午休避暑，别硬撑</div>
+      <div class="plan-tabs">
+        <div class="plan-tab sun active" onclick="switchPlan(this,'sun','d6')">☀️ 方案A 标准版</div>
+        <div class="plan-tab rain" onclick="switchPlan(this,'rain','d6')">🔥 方案B 高温避暑版</div>
+      </div>
+      <div class="plan-content active" id="d6-sun">
+        <div class="table-wrap"><table>
+          <tr><th>时间</th><th>景点</th><th>需预约</th><th>价格</th><th>时长</th></tr>
+          <tr><td>09:00</td><td><strong>阿尔卡萨尔 Real Alcázar</strong> <a class="map-link" href="https://maps.google.com/?q=Real+Alcázar+Sevilla" target="_blank">📍</a></td><td>⚡ 必须！</td><td>€14.50</td><td>2.5–3h</td></tr>
+          <tr><td>12:15</td><td><strong>大教堂+吉拉达塔 Catedral+Giralda</strong> <a class="map-link" href="https://maps.google.com/?q=Catedral+de+Sevilla" target="_blank">📍</a></td><td>建议</td><td>€11（周一16-18点免费）</td><td>1.5h</td></tr>
+          <tr><td>13:30</td><td>午饭+午休避暑</td><td>—</td><td>€15–25</td><td>3h</td><td></td></tr>
+          <tr><td>16:30</td><td><strong>西班牙广场 Plaza de España</strong> <a class="map-link" href="https://maps.google.com/?q=Plaza+de+España+Sevilla" target="_blank">📍</a></td><td>否</td><td>免费</td><td>1.5h</td></tr>
+          <tr><td>18:00</td><td>瓜达尔基维尔河岸漫步 <a class="map-link" href="https://maps.google.com/?q=Torre+del+Oro+Sevilla" target="_blank">📍</a></td><td>否</td><td>免费</td><td>1.5h</td></tr>
+          <tr><td>20:30</td><td><strong>弗拉明戈表演</strong></td><td>建议提前</td><td>€20–35</td><td>2h</td><td>见下方推荐</td></tr>
+        </table></div>
+      </div>
+      <div class="plan-content" id="d6-rain">
+        <div class="table-wrap"><table>
+          <tr><th>时间</th><th>景点</th><th>价格</th><th>时长</th></tr>
+          <tr><td>09:30</td><td><strong>弗拉明戈博物馆</strong> <a class="map-link" href="https://maps.google.com/?q=Museo+del+Baile+Flamenco+Sevilla" target="_blank">📍</a></td><td>€10</td><td>2h</td></tr>
+          <tr><td>16:30</td><td>阿尔卡萨尔+大教堂（傍晚）<a class="map-link" href="https://maps.google.com/?q=Real+Alcázar+Sevilla" target="_blank">📍</a></td><td>€14.50+€11</td><td>3h</td></tr>
+          <tr><td>19:30</td><td><strong>特里亚纳区 Triana</strong> <a class="map-link" href="https://maps.google.com/?q=Triana+Sevilla" target="_blank">📍</a></td><td>免费</td><td>1.5h</td></tr>
+        </table></div>
+      </div>
+      <div class="sep"></div>
+      <strong>💃 弗拉明戈推荐</strong>
+      <div class="table-wrap"><table>
+        <tr><th>场地</th><th>类型</th><th>价格</th><th>地图</th></tr>
+        <tr><td><strong>Casa de la Memoria</strong></td><td>亲密小剧场，正宗⭐⭐⭐⭐⭐</td><td>€20</td><td><a class="map-link" href="https://maps.google.com/?q=Casa+de+la+Memoria+Sevilla" target="_blank">📍</a></td></tr>
+        <tr><td><strong>La Carbonería</strong></td><td>免费！酒吧自发演出</td><td>免费</td><td><a class="map-link" href="https://maps.google.com/?q=La+Carbonería+Sevilla" target="_blank">📍</a></td></tr>
+      </table></div>
+    </div>
+  </div>
+
+  <!-- DAY 7 -->
+  <!-- D7: SEVILLE DAY 2 -->
+  <div class="day-card">
+    <div class="day-header" onclick="toggleDay(this)">
+      <div class="day-num seville">D7</div>
+      <div class="day-info"><div class="day-date">6月24日 周二 ✨新增</div><div class="day-title">🌹 塞维利亚 Day 2 · 深度安达卢西亚</div><div class="day-subtitle">都市阳伞 · 特里亚纳市场 · 贝拉斯阿尔特斯博物馆 · 黄金塔 · 最古老酒吧</div></div>
+      <div class="day-toggle">▼</div>
+    </div>
+    <div class="day-body">
+      <div class="map-route-box">
+        <div class="label">📍 今日路线：都市阳伞 → 特里亚纳 → 贝拉斯阿尔特斯 → 黄金塔 → 阿拉梅达大道</div>
+        <a class="map-btn" href="https://www.google.com/maps/dir/Metropol+Parasol+Sevilla/Mercado+de+Triana+Sevilla/Museo+de+Bellas+Artes+Sevilla/Torre+del+Oro+Sevilla/Alameda+de+Hércules+Sevilla" target="_blank">🗺️ 全天路线地图</a>
+      </div>
+      <div class="tip-box">🎉 <strong>今天是周二</strong>，贝拉斯阿尔特斯博物馆<strong>免费</strong>！而且今天可以去比圣十字区更本地的特里亚纳，体验真正的安达卢西亚生活。</div>
+      <div class="plan-tabs">
+        <div class="plan-tab sun active" onclick="switchPlan(this,'sun','d7')">☀️ 方案A 塞维利亚深度游</div>
+        <div class="plan-tab rain" onclick="switchPlan(this,'rain','d7')">🚂 方案B 科尔多瓦一日游</div>
+      </div>
+      <div class="plan-content active" id="d7-sun">
+        <div class="table-wrap"><table>
+          <tr><th>时间</th><th>景点/活动</th><th>需预约</th><th>价格</th><th>时长</th><th>备注</th></tr>
+          <tr><td>09:00</td><td><strong>都市阳伞 Metropol Parasol（Las Setas）</strong> <a class="map-link" href="https://maps.google.com/?q=Metropol+Parasol+Sevilla" target="_blank">📍</a></td><td>否</td><td>屋顶€3（含饮料）</td><td>1h</td><td>清晨光线最美，俯瞰塞维利亚老城</td></tr>
+          <tr><td>10:00</td><td><strong>特里亚纳区 Triana</strong> <a class="map-link" href="https://maps.google.com/?q=Triana+Sevilla" target="_blank">📍</a></td><td>否</td><td>免费</td><td>1h步行</td><td>过特里亚纳桥，感受河对岸的真实塞维利亚</td></tr>
+          <tr><td>11:00</td><td><strong>特里亚纳市场 Mercado de Triana</strong> <a class="map-link" href="https://maps.google.com/?q=Mercado+de+Triana+Sevilla" target="_blank">📍</a></td><td>否</td><td>免费逛</td><td>1h</td><td>最本地的菜市场，瓷砖工坊，闻各种火腿和奶酪香气</td></tr>
+          <tr><td>12:00</td><td>特里亚纳午餐</td><td>—</td><td>€12–18</td><td>1.5h</td><td>推荐：Bar Bistec（当地人排队的小馆）</td></tr>
+          <tr><td>13:30</td><td>午休避暑（回酒店）</td><td>—</td><td>—</td><td>2h</td><td>6月塞维利亚14点最热，必须休息</td></tr>
+          <tr><td>15:30</td><td><strong>贝拉斯阿尔特斯博物馆 Museo de Bellas Artes</strong> <a class="map-link" href="https://maps.google.com/?q=Museo+de+Bellas+Artes+Sevilla" target="_blank">📍</a></td><td>否</td><td><strong>周二免费！</strong></td><td>1.5h</td><td>西班牙第二大美术馆，穆里略、苏尔瓦兰杰作，且今天免费</td></tr>
+          <tr><td>17:00</td><td><strong>黄金塔 Torre del Oro</strong> <a class="map-link" href="https://maps.google.com/?q=Torre+del+Oro+Sevilla" target="_blank">📍</a></td><td>否</td><td>€3（周一免费）</td><td>1h</td><td>13世纪伊斯兰塔楼，瓜达尔基维尔河倒影极美</td></tr>
+          <tr><td>18:00</td><td><strong>河岸漫步 + 卡斯蒂亚码头</strong> <a class="map-link" href="https://maps.google.com/?q=Paseo+de+Colón+Sevilla" target="_blank">📍</a></td><td>否</td><td>免费</td><td>1h</td><td>傍晚最舒适，河边啤酒看夕阳</td></tr>
+          <tr><td>19:30</td><td><strong>阿拉梅达大道 Alameda de Hércules</strong> <a class="map-link" href="https://maps.google.com/?q=Alameda+de+Hércules+Sevilla" target="_blank">📍</a></td><td>否</td><td>免费</td><td>1.5h</td><td>塞维利亚最本地的广场，傍晚挤满当地人，露天酒吧氛围拉满</td></tr>
+          <tr><td>21:00</td><td><strong>El Rinconcillo 晚餐</strong> <a class="map-link" href="https://maps.google.com/?q=El+Rinconcillo+Sevilla" target="_blank">📍</a></td><td>建议</td><td>€15–25</td><td>—</td><td>⭐ <strong>1670年开业，塞维利亚最古老酒吧！</strong> 菜单用粉笔写在黑板上，必点：Espinacas con garbanzos（菠菜鹰嘴豆）</td></tr>
+        </table></div>
+      </div>
+      <div class="plan-content" id="d7-rain">
+        <div class="info-box">🚂 <strong>科尔多瓦一日游！</strong> 距塞维利亚仅45分钟高铁（AVE），是整个伊比利亚半岛最震撼的城市之一，强烈推荐！</div>
+        <div class="table-wrap"><table>
+          <tr><th>时间</th><th>活动</th><th>价格</th><th>时长</th><th>备注</th></tr>
+          <tr><td>08:30</td><td>塞维利亚Santa Justa站 → 科尔多瓦 <a class="map-link" href="https://maps.google.com/?q=Sevilla+Santa+Justa+Station" target="_blank">📍</a></td><td>€15–25/人</td><td>45min AVE</td><td>提前在Renfe.com订票</td></tr>
+          <tr><td>09:30</td><td><strong>清真寺大教堂 Mezquita-Catedral ⭐⭐⭐</strong> <a class="map-link" href="https://maps.google.com/?q=Mezquita-Catedral+Córdoba" target="_blank">📍</a></td><td>€13，需提前网订</td><td>3h</td><td>世界遗址，伊斯兰柱廊中突然出现天主教大教堂，视觉冲击极大</td></tr>
+          <tr><td>12:30</td><td><strong>犹太区 Judería + 鲜花小巷</strong> <a class="map-link" href="https://maps.google.com/?q=Callejón+de+las+Flores+Córdoba" target="_blank">📍</a></td><td>免费</td><td>1h</td><td>粉墙+花盆满溢，最上镜的小巷之一</td></tr>
+          <tr><td>14:00</td><td><strong>罗马桥 + 午餐</strong> <a class="map-link" href="https://maps.google.com/?q=Roman+Bridge+Córdoba" target="_blank">📍</a></td><td>桥免费</td><td>1.5h</td><td>桥上眺望清真寺，壮观</td></tr>
+          <tr><td>16:00</td><td>自由逛，买纪念品</td><td>—</td><td>1h</td><td>科尔多瓦皮具很有名</td></tr>
+          <tr><td>17:30</td><td>AVE返回塞维利亚</td><td>€15–25</td><td>45min</td><td>—</td></tr>
+          <tr><td>20:00</td><td>塞维利亚晚餐</td><td>€15–25</td><td>—</td><td>El Rinconcillo 或 Eslava</td></tr>
+        </table></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- D8: SEVILLE MORNING → GRANADA -->
+  <div class="day-card">
+    <div class="day-header" onclick="toggleDay(this)">
+      <div class="day-num seville">D8</div>
+      <div class="day-info"><div class="day-date">6月25日 周三</div><div class="day-title">🚌 塞维利亚上午 → 格拉纳达</div><div class="day-subtitle">皮拉托斯宫（可选）· 大巴去格拉纳达 · 阿尔拜辛 · 圣尼古拉斯日落</div></div>
+      <div class="day-toggle">▼</div>
+    </div>
+    <div class="day-body">
+      <div class="map-route-box">
+        <div class="label">📍 塞维利亚上午 + 格拉纳达傍晚路线</div>
+        <a class="map-btn" href="https://www.google.com/maps/dir/Casa+de+Pilatos+Sevilla/Sevilla+Bus+Station" target="_blank">🗺️ 塞维利亚上午</a>
+        <a class="map-btn alt" href="https://www.google.com/maps/dir/Albaicín+Granada/Mirador+de+San+Nicolás+Granada" target="_blank">🗺️ 格拉纳达傍晚</a>
+      </div>
+      <div class="table-wrap"><table>
+        <tr><th>时间</th><th>活动</th><th>价格</th><th>时长</th><th>备注</th></tr>
+        <tr><td>09:00</td><td><strong>皮拉托斯宫 Casa de Pilatos</strong>（可选）<a class="map-link" href="https://maps.google.com/?q=Casa+de+Pilatos+Sevilla" target="_blank">📍</a></td><td>€12</td><td>1.5h</td><td>被称为"小阿尔罕布拉"，摩尔式庭院极美；精力充沛可去，或直接在Santa Cruz早餐漫步</td></tr>
+        <tr><td>10:30</td><td>Santa Cruz最后漫步，买纪念品 <a class="map-link" href="https://maps.google.com/?q=Barrio+Santa+Cruz+Sevilla" target="_blank">📍</a></td><td>免费</td><td>1h</td><td>塞维利亚最后的告别</td></tr>
+        <tr><td>11:30</td><td>取行李→打车去巴士站</td><td>€8</td><td>—</td><td>—</td></tr>
+      </table></div>
+      <div class="transport-info"><h4>🚌 塞维利亚 → 格拉纳达 | ALSA大巴</h4>
+        从 Plaza San Sebastián 站出发，12:30–14:00 多班，约3小时，€18–22<br>
+        预订：<a href="https://alsa.com" target="_blank">alsa.com</a> · 到格拉纳达打车进市区约€8
+      </div>
+      <div class="table-wrap"><table>
+        <tr><th>时间</th><th>活动</th><th>费用</th><th>备注</th></tr>
+        <tr><td>16:00</td><td>抵达格拉纳达，入住（Plaza Nueva附近）<a class="map-link" href="https://maps.google.com/?q=Plaza+Nueva+Granada" target="_blank">📍</a></td><td>—</td><td>建议住大教堂或Albaicín附近</td></tr>
+        <tr><td>17:00</td><td><strong>阿尔拜辛区 Albaicín 漫步</strong> <a class="map-link" href="https://maps.google.com/?q=Albaicín+Granada" target="_blank">📍</a></td><td>免费</td><td>阿拉伯风格老城，UNESCO遗址，在迷宫小巷里迷路</td></tr>
+        <tr><td>19:30</td><td><strong>⭐ 圣尼古拉斯观景台日落</strong> <a class="map-link" href="https://maps.google.com/?q=Mirador+de+San+Nicolás+Granada" target="_blank">📍</a></td><td>免费</td><td>正对阿尔罕布拉宫+内华达雪山，全程最美镜头，必去！</td></tr>
+        <tr><td>21:00</td><td><strong>🍺 格拉纳达免费Tapas！</strong> <a class="map-link" href="https://maps.google.com/?q=Bar+Los+Diamantes+Granada" target="_blank">📍</a></td><td>酒€3–5/杯</td><td>点一杯酒送一盘tapas，越喝越多！Bar Los Diamantes最推荐</td></tr>
+      </table></div>
+    </div>
+  </div>
+
+  <!-- D9: GRANADA ALHAMBRA -->
+  <div class="day-card">
+    <div class="day-header" onclick="toggleDay(this)">
+      <div class="day-num granada">D9</div>
+      <div class="day-info"><div class="day-date">6月26日 周四</div><div class="day-title">🏯 格拉纳达·阿尔罕布拉宫 / Alhambra Day</div><div class="day-subtitle">纳斯里德宫 · 赫内拉利菲花园 · 卡门花园 · 大教堂 · 免费Tapas</div></div>
+      <div class="day-toggle">▼</div>
+    </div>
+    <div class="day-body">
+      <div class="map-route-box">
+        <div class="label">📍 今日路线：阿尔罕布拉 → 卡门花园 → 大教堂 → 王室礼拜堂 → Tapas</div>
+        <a class="map-btn" href="https://www.google.com/maps/dir/La+Alhambra+Granada/Carmen+de+los+Mártires+Granada/Catedral+de+Granada/Capilla+Real+Granada/Bodegas+Castañeda+Granada" target="_blank">🗺️ 全天路线地图</a>
+      </div>
+      <div class="warn-box">🔴 <strong>纳斯里德宫当天无票！</strong> 必须现在预订：<a href="https://alhambra-patronato.es" target="_blank">alhambra-patronato.es</a> — 全票€19含三个区域</div>
+      <div class="plan-tabs">
+        <div class="plan-tab sun active" onclick="switchPlan(this,'sun','d9')">🏯 方案A 有票（正常）</div>
+        <div class="plan-tab rain" onclick="switchPlan(this,'rain','d9')">😅 方案B 万一没票</div>
+      </div>
+      <div class="plan-content active" id="d9-sun">
+        <div class="table-wrap"><table>
+          <tr><th>时间</th><th>景点</th><th>价格</th><th>时长</th><th>备注</th></tr>
+          <tr><td>08:30</td><td>步行/打车至阿尔罕布拉（€6）<a class="map-link" href="https://maps.google.com/?q=La+Alhambra+Granada" target="_blank">📍</a></td><td>—</td><td>—</td><td>提前到检票口，不能迟到！</td></tr>
+          <tr><td>09:00</td><td><strong>纳斯里德宫 Nasrid Palaces</strong></td><td>含在全票€19</td><td>1.5h</td><td>⚠️ 严格按票面时间入场，迟到30min不让进！世界最美建筑之一</td></tr>
+          <tr><td>—</td><td><strong>阿尔卡萨巴城堡 Alcazaba</strong></td><td>含在€19</td><td>1h</td><td>最古老部分，爬塔楼俯瞰格拉纳达全城</td></tr>
+          <tr><td>—</td><td><strong>赫内拉利菲花园 Generalife</strong></td><td>含在€19</td><td>1h</td><td>摩尔式园林，水渠喷泉，夏宫，拍照绝美</td></tr>
+          <tr><td>13:30</td><td>午饭（宫殿旁或打车回市区）</td><td>€12–18</td><td>1.5h</td><td>—</td></tr>
+          <tr><td>15:00</td><td><strong>格拉纳达大教堂 Catedral</strong> <a class="map-link" href="https://maps.google.com/?q=Catedral+de+Granada" target="_blank">📍</a></td><td>€5</td><td>1.5h</td><td>文艺复兴风格，西班牙最大教堂之一</td></tr>
+          <tr><td>17:00</td><td><strong>王室礼拜堂 Capilla Real</strong> <a class="map-link" href="https://maps.google.com/?q=Capilla+Real+Granada" target="_blank">📍</a></td><td>€5</td><td>1h</td><td>伊莎贝拉一世&费尔南多二世长眠处</td></tr>
+          <tr><td>18:30</td><td><strong>卡门花园 Carmen de los Mártires</strong> <a class="map-link" href="https://maps.google.com/?q=Carmen+de+los+Mártires+Granada" target="_blank">📍</a></td><td>免费！</td><td>1.5h</td><td>阿尔罕布拉旁隐秘花园，几乎没游客，极美极静</td></tr>
+          <tr><td>20:30</td><td><strong>免费Tapas之旅</strong> <a class="map-link" href="https://maps.google.com/?q=Bodegas+Castañeda+Granada" target="_blank">📍</a></td><td>买酒即可</td><td>2h</td><td>Bar Los Diamantes、Bodegas Castañeda、La Tana，越喝越多菜！</td></tr>
+        </table></div>
+      </div>
+      <div class="plan-content" id="d9-rain">
+        <div class="table-wrap"><table>
+          <tr><th>时间</th><th>景点</th><th>价格</th><th>时长</th><th>备注</th></tr>
+          <tr><td>09:00</td><td><strong>萨克罗蒙特洞穴区 Sacromonte</strong> <a class="map-link" href="https://maps.google.com/?q=Sacromonte+Granada" target="_blank">📍</a></td><td>免费</td><td>2h</td><td>吉普赛人洞穴社区，与阿尔罕布拉遥望</td></tr>
+          <tr><td>11:00</td><td>大教堂+王室礼拜堂</td><td>€10</td><td>2h</td><td>—</td></tr>
+          <tr><td>15:00</td><td><strong>阿拉伯浴场 Hammam Al Ándalus</strong> <a class="map-link" href="https://maps.google.com/?q=Hammam+Al+Andalus+Granada" target="_blank">📍</a></td><td>€27–38</td><td>2.5h</td><td>提前预约 hammamspain.com，超级放松</td></tr>
+          <tr><td>21:30</td><td>Sacromonte洞穴弗拉明戈 <a class="map-link" href="https://maps.google.com/?q=Zambra+María+la+Canastera+Granada" target="_blank">📍</a></td><td>€25</td><td>1.5h</td><td>Zambra María la Canastera，洞穴里的弗拉明戈</td></tr>
+        </table></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="day-card">
+    <div class="day-header" onclick="toggleDay(this)">
+      <div class="day-num granada">D10</div>
+      <div class="day-info"><div class="day-date">6月27日 周五</div><div class="day-title">✈️ 格拉纳达上午 → 巴塞罗那</div><div class="day-subtitle">老城最后漫步 · 廉航飞巴塞 · 兰布拉大道初探</div></div>
+      <div class="day-toggle">▼</div>
+    </div>
+    <div class="day-body">
+      <div class="map-route-box">
+        <div class="label">📍 抵达巴塞罗那路线</div>
+        <a class="map-btn" href="https://www.google.com/maps/dir/Barcelona+Airport/Las+Ramblas+Barcelona/El+Born+Barcelona" target="_blank">🗺️ 机场→市区路线</a>
+      </div>
+      <div class="table-wrap"><table>
+        <tr><th>时间</th><th>活动</th><th>费用</th><th>备注</th></tr>
+        <tr><td>09:00</td><td>自由活动，买纪念品（石榴工艺品、皮具）</td><td>—</td><td>格拉纳达特产</td></tr>
+        <tr><td>11:30</td><td>打车去机场 <a class="map-link" href="https://maps.google.com/?q=Federico+García+Lorca+Granada+Airport" target="_blank">📍</a></td><td>€25</td><td>机场距市区17km</td></tr>
+      </table></div>
+      <div class="transport-info"><h4>✈️ 格拉纳达(GRX) → 巴塞罗那(BCN) · 直飞1.5h</h4>
+        Vueling €35–80 / Ryanair €25–70 · 提前2–4周订<br>
+        建议选13:00–16:00的航班，上午有足够时间游览
+      </div>
+      <div class="table-wrap"><table>
+        <tr><th>时间</th><th>活动</th><th>费用</th><th>备注</th></tr>
+        <tr><td>16:00</td><td>Aerobús大巴→市区 <a class="map-link" href="https://maps.google.com/?q=Barcelona+Airport+T1" target="_blank">📍</a></td><td>€6.75</td><td>约40min到Plaça Catalunya</td></tr>
+        <tr><td>17:30</td><td>入住酒店（Eixample或El Born）</td><td>—</td><td>—</td></tr>
+        <tr><td>18:30</td><td><strong>兰布拉大道 Las Ramblas</strong> <a class="map-link" href="https://maps.google.com/?q=La+Rambla+Barcelona" target="_blank">📍</a></td><td>免费</td><td>⚠️ 注意扒手，包包放前面！</td></tr>
+        <tr><td>20:00</td><td>晚餐，El Born区 <a class="map-link" href="https://maps.google.com/?q=El+Born+Barcelona" target="_blank">📍</a></td><td>€20–30</td><td>—</td></tr>
+      </table></div>
+    </div>
+  </div>
+
+  <!-- DAY 11 -->
+  <div class="day-card">
+    <div class="day-header" onclick="toggleDay(this)">
+      <div class="day-num barcelona">D11</div>
+      <div class="day-info"><div class="day-date">6月28日 周六</div><div class="day-title">⛪ 巴塞罗那·高迪日 / Gaudí Day</div><div class="day-subtitle">圣家堂 · 桂尔公园 · 格拉西亚区 · 格拉西亚大道</div></div>
+      <div class="day-toggle">▼</div>
+    </div>
+    <div class="day-body">
+      <div class="map-route-box">
+        <div class="label">📍 今日路线：圣家堂 → 桂尔公园 → 格拉西亚区 → 格拉西亚大道</div>
+        <a class="map-btn" href="https://www.google.com/maps/dir/Sagrada+Família+Barcelona/Park+Güell+Barcelona/Gràcia+Barcelona/Passeig+de+Gràcia+Barcelona" target="_blank">🗺️ 全天路线地图</a>
+      </div>
+      <div class="plan-tabs">
+        <div class="plan-tab sun active" onclick="switchPlan(this,'sun','d11')">☀️ 方案A 高迪经典</div>
+        <div class="plan-tab rain" onclick="switchPlan(this,'rain','d11')">🌧️ 方案B 雨天</div>
+      </div>
+      <div class="plan-content active" id="d11-sun">
+        <div class="table-wrap"><table>
+          <tr><th>时间</th><th>景点</th><th>需预约</th><th>价格</th><th>时长</th></tr>
+          <tr><td>09:00</td><td><strong>圣家堂 Sagrada Família</strong> <a class="map-link" href="https://maps.google.com/?q=Sagrada+Familia+Barcelona" target="_blank">📍</a></td><td>⚡ 必须！</td><td>€26–36</td><td>2–2.5h</td></tr>
+          <tr><td>13:00</td><td>午饭（格拉西亚区）<a class="map-link" href="https://maps.google.com/?q=Gràcia+Barcelona" target="_blank">📍</a></td><td>—</td><td>€15–25</td><td>—</td></tr>
+          <tr><td>14:30</td><td><strong>桂尔公园 Park Güell</strong> <a class="map-link" href="https://maps.google.com/?q=Park+Güell+Barcelona" target="_blank">📍</a></td><td>⚡ 必须！</td><td>€10</td><td>2h</td></tr>
+          <tr><td>16:30</td><td><strong>格拉西亚区漫步</strong> <a class="map-link" href="https://maps.google.com/?q=Vila+de+Gràcia+Barcelona" target="_blank">📍</a></td><td>否</td><td>免费</td><td>2h</td></tr>
+          <tr><td>18:30</td><td><strong>格拉西亚大道 Passeig de Gràcia</strong> <a class="map-link" href="https://maps.google.com/?q=Passeig+de+Gràcia+Barcelona" target="_blank">📍</a></td><td>否</td><td>免费</td><td>1.5h</td></tr>
+          <tr><td>20:30</td><td>晚餐</td><td>—</td><td>€20–30</td><td>—</td></tr>
+        </table></div>
+      </div>
+      <div class="plan-content" id="d11-rain">
+        <div class="table-wrap"><table>
+          <tr><th>时间</th><th>景点</th><th>价格</th><th>时长</th></tr>
+          <tr><td>09:00</td><td>哥特区漫步 <a class="map-link" href="https://maps.google.com/?q=Barri+Gòtic+Barcelona" target="_blank">📍</a></td><td>免费</td><td>2h</td></tr>
+          <tr><td>11:00</td><td><strong>毕加索博物馆</strong> <a class="map-link" href="https://maps.google.com/?q=Museu+Picasso+Barcelona" target="_blank">📍</a></td><td>€15</td><td>2h</td></tr>
+          <tr><td>14:30</td><td>圣家堂（室内为主）<a class="map-link" href="https://maps.google.com/?q=Sagrada+Familia+Barcelona" target="_blank">📍</a></td><td>€26</td><td>1.5h</td></tr>
+        </table></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- DAY 12 -->
+  <div class="day-card">
+    <div class="day-header" onclick="toggleDay(this)">
+      <div class="day-num barcelona">D12</div>
+      <div class="day-info"><div class="day-date">6月29日 周日</div><div class="day-title">🏖️ 巴塞罗那·建筑+海滩 / Day 2</div><div class="day-subtitle">巴特略之家 · La Pedrera · El Born · Barceloneta海滩告别大餐</div></div>
+      <div class="day-toggle">▼</div>
+    </div>
+    <div class="day-body">
+      <div class="map-route-box">
+        <div class="label">📍 今日路线：Casa Batlló → La Pedrera → El Born → Barceloneta海滩</div>
+        <a class="map-btn" href="https://www.google.com/maps/dir/Casa+Batlló+Barcelona/Casa+Milà+Barcelona/El+Born+Barcelona/Barceloneta+Beach+Barcelona" target="_blank">🗺️ 全天路线地图</a>
+      </div>
+      <div class="plan-tabs">
+        <div class="plan-tab sun active" onclick="switchPlan(this,'sun','d12')">☀️ 方案A 晴天</div>
+        <div class="plan-tab rain" onclick="switchPlan(this,'rain','d12')">🌧️ 方案B 雨天</div>
+      </div>
+      <div class="plan-content active" id="d12-sun">
+        <div class="table-wrap"><table>
+          <tr><th>时间</th><th>景点</th><th>需预约</th><th>价格</th><th>时长</th></tr>
+          <tr><td>09:00</td><td><strong>巴特略之家 Casa Batlló</strong> <a class="map-link" href="https://maps.google.com/?q=Casa+Batlló+Barcelona" target="_blank">📍</a></td><td>⚡ 必须！</td><td>€35</td><td>2h</td></tr>
+          <tr><td>11:00</td><td><strong>米拉之家 La Pedrera</strong> <a class="map-link" href="https://maps.google.com/?q=Casa+Milà+Barcelona" target="_blank">📍</a></td><td>建议</td><td>€25</td><td>1h</td></tr>
+          <tr><td>13:30</td><td>午饭（El Born区）<a class="map-link" href="https://maps.google.com/?q=El+Born+Barcelona" target="_blank">📍</a></td><td>—</td><td>€15–25</td><td>—</td></tr>
+          <tr><td>15:00</td><td><strong>El Born + 圣玛利亚德尔马教堂</strong> <a class="map-link" href="https://maps.google.com/?q=Santa+Maria+del+Mar+Barcelona" target="_blank">📍</a></td><td>否</td><td>免费</td><td>2h</td></tr>
+          <tr><td>18:30</td><td><strong>巴塞罗内塔海滩 🌊</strong> <a class="map-link" href="https://maps.google.com/?q=Barceloneta+Beach+Barcelona" target="_blank">📍</a></td><td>否</td><td>免费</td><td>1.5h</td></tr>
+          <tr><td>20:30</td><td><strong>告别大餐</strong> <a class="map-link" href="https://maps.google.com/?q=Can+Solé+Barcelona" target="_blank">📍</a></td><td>强烈建议预约</td><td>€35–50</td><td>—</td></tr>
+        </table></div>
+      </div>
+      <div class="plan-content" id="d12-rain">
+        <div class="table-wrap"><table>
+          <tr><th>时间</th><th>景点</th><th>价格</th><th>时长</th></tr>
+          <tr><td>09:30</td><td><strong>MNAC国家艺术博物馆</strong> <a class="map-link" href="https://maps.google.com/?q=Museu+Nacional+d'Art+de+Catalunya+Barcelona" target="_blank">📍</a></td><td>€12（周六14:30后免费）</td><td>2.5h</td></tr>
+          <tr><td>14:30</td><td>Casa Batlló <a class="map-link" href="https://maps.google.com/?q=Casa+Batlló+Barcelona" target="_blank">📍</a></td><td>€35</td><td>2h</td></tr>
+          <tr><td>17:00</td><td>购物 Passeig de Gràcia <a class="map-link" href="https://maps.google.com/?q=Passeig+de+Gràcia+Barcelona" target="_blank">📍</a></td><td>免费</td><td>—</td></tr>
+          <tr><td>20:30</td><td>告别大餐</td><td>€35–50</td><td>—</td></tr>
+        </table></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- DAY 13 -->
+  <div class="day-card">
+    <div class="day-header" onclick="toggleDay(this)">
+      <div class="day-num athens">D13</div>
+      <div class="day-info"><div class="day-date">6月30日 周一</div><div class="day-title">🏛️ BCN → 雅典8h中转 → 上海浦东</div><div class="day-subtitle">宪法广场 · Monastiraki早餐 · 卫城远眺 · 吉祥HO1658回家</div></div>
+      <div class="day-toggle">▼</div>
+    </div>
+    <div class="day-body">
+      <div class="map-route-box">
+        <div class="label">📍 雅典快闪路线：Syntagma → Monastiraki → 卫城山脚 → 哈德良拱门</div>
+        <a class="map-btn" href="https://www.google.com/maps/dir/Syntagma+Square+Athens/Monastiraki+Athens/Acropolis+Athens/Arch+of+Hadrian+Athens" target="_blank">🗺️ 雅典快闪地图</a>
+      </div>
+      <div class="tip-box">🎉 <strong>彩蛋日！</strong> 8小时中转，白送一个希腊早晨。进城4–4.5小时快闪！</div>
+      <div class="flight-card" style="margin:12px 0">
+        <div class="flight-route">
+          <span class="airport-code">BCN</span>✈<span class="airport-code" style="background:#5B4FCF">ATH</span><span style="color:#888;font-size:.85rem">8h</span><span class="airport-code">PVG</span>
+        </div>
+        <div style="font-size:.85rem;color:var(--mid)">BCN→ATH 另购（06:00-07:00起飞配合中转）· <strong>HO1658</strong> 雅典13:45起飞 → <strong>7月1日 05:05</strong>抵上海浦东</div>
+      </div>
+      <div class="table-wrap"><table>
+        <tr><th>时间（雅典当地）</th><th>活动</th><th>价格</th><th>交通</th><th>备注</th></tr>
+        <tr><td>~07:00-09:30 抵达</td><td>地铁3号线蓝线进城 <a class="map-link" href="https://maps.google.com/?q=Athens+International+Airport" target="_blank">📍</a></td><td>€10.50往返</td><td>机场→Syntagma 40min</td><td>直接买往返票</td></tr>
+        <tr><td>+40min</td><td><strong>宪法广场 Syntagma</strong> <a class="map-link" href="https://maps.google.com/?q=Syntagma+Square+Athens" target="_blank">📍</a></td><td>免费</td><td>出地铁即达</td><td>整点卫兵换岗！</td></tr>
+        <tr><td>+15min步行</td><td><strong>Monastiraki 希腊早餐</strong> <a class="map-link" href="https://maps.google.com/?q=Monastiraki+Athens" target="_blank">📍</a></td><td>€8–12</td><td>步行10min</td><td>Spanakopita+希腊酸奶蜂蜜+咖啡</td></tr>
+        <tr><td>+1小时</td><td><strong>卫城山脚远眺 Acropolis</strong> <a class="map-link" href="https://maps.google.com/?q=Acropolis+Athens" target="_blank">📍</a></td><td>免费（外景）</td><td>步行10min</td><td>时间不够爬上去，山脚仰望帕特农同样震撼</td></tr>
+        <tr><td>+30min</td><td><strong>哈德良拱门 Arch of Hadrian</strong> <a class="map-link" href="https://maps.google.com/?q=Arch+of+Hadrian+Athens" target="_blank">📍</a></td><td>免费</td><td>步行5min</td><td>罗马建筑，适合拍照</td></tr>
+        <tr><td>离城</td><td><strong>打车返回机场</strong></td><td>€38–45 (Bolt)</td><td>30–40min</td><td>建议打车，比地铁省20min</td></tr>
+        <tr><td>11:00</td><td>到达雅典机场（ATH）</td><td>—</td><td>—</td><td>提前2.5h到！</td></tr>
+        <tr><td><strong>13:45</strong></td><td><strong>🛫 吉祥航空 HO1658 起飞</strong></td><td>—</td><td>—</td><td>飞行约10.5小时</td></tr>
+        <tr style="background:#E8F5E9"><td><strong>7月1日 05:05</strong></td><td><strong>🏠 抵达上海浦东！圆满回家！</strong></td><td>—</td><td>—</td><td>13天，6城，2国，1彩蛋！</td></tr>
+      </table></div>
+      <div class="info-box">💡 雅典机场Duty Free有好的橄榄油和蜂蜜，候机时顺手扫货！</div>
+    </div>
+  </div>
+</div>
+
+<!-- HOTELS -->
+<div class="section" id="hotels">
+  <h2 class="section-title">🏨 各城市住宿推荐</h2>
+  <div class="hotel-city"><h4>🔴 马德里 Madrid（2晚）推荐住Sol/Chueca区</h4>
+    <div class="table-wrap"><table>
+      <tr><th>酒店</th><th>区域</th><th>价格/晚</th><th>地图</th><th>特色</th></tr>
+      <tr><td><strong>Room Mate Óscar</strong></td><td>Chueca</td><td>€80–110</td><td><a class="map-link" href="https://maps.google.com/?q=Room+Mate+Oscar+Hotel+Madrid" target="_blank">📍</a></td><td>设计感强，屋顶泳池</td></tr>
+      <tr><td><strong>Generator Madrid</strong></td><td>Atocha</td><td>€60–80（私人间）</td><td><a class="map-link" href="https://maps.google.com/?q=Generator+Hostel+Madrid" target="_blank">📍</a></td><td>精品青旅，有公共区域</td></tr>
+    </table></div>
+  </div>
+  <div class="hotel-city"><h4>🟢 里斯本 Lisbon（3晚）推荐住Chiado/Alfama区</h4>
+    <div class="table-wrap"><table>
+      <tr><th>酒店</th><th>区域</th><th>价格/晚</th><th>地图</th><th>特色</th></tr>
+      <tr><td><strong>Hotel do Chiado</strong></td><td>Chiado</td><td>€90–120</td><td><a class="map-link" href="https://maps.google.com/?q=Hotel+do+Chiado+Lisboa" target="_blank">📍</a></td><td>位置完美，视野极好</td></tr>
+      <tr><td><strong>Yes! Hostel Lisbon</strong></td><td>Rossio</td><td>€55–75（私人间）</td><td><a class="map-link" href="https://maps.google.com/?q=Yes+Hostel+Lisbon" target="_blank">📍</a></td><td>多次获奖青旅</td></tr>
+    </table></div>
+  </div>
+  <div class="hotel-city"><h4>🟠 塞维利亚 Seville（2晚）推荐住Santa Cruz区</h4>
+    <div class="table-wrap"><table>
+      <tr><th>酒店</th><th>区域</th><th>价格/晚</th><th>地图</th><th>特色</th></tr>
+      <tr><td><strong>Hotel Alminar</strong></td><td>Santa Cruz</td><td>€75–95</td><td><a class="map-link" href="https://maps.google.com/?q=Hotel+Alminar+Sevilla" target="_blank">📍</a></td><td>离Alcázar步行3分钟</td></tr>
+      <tr><td><strong>Hotel Doña Manuela</strong></td><td>Arenal</td><td>€65–85</td><td><a class="map-link" href="https://maps.google.com/?q=Hotel+Doña+Manuela+Sevilla" target="_blank">📍</a></td><td>性价比高，安静</td></tr>
+    </table></div>
+  </div>
+  <div class="hotel-city"><h4>🟣 格拉纳达 Granada（3晚）推荐住Albaicín/大教堂附近</h4>
+    <div class="table-wrap"><table>
+      <tr><th>酒店</th><th>区域</th><th>价格/晚</th><th>地图</th><th>特色</th></tr>
+      <tr><td><strong>Hotel Palacio de los Navas</strong></td><td>大教堂旁</td><td>€80–110</td><td><a class="map-link" href="https://maps.google.com/?q=Hotel+Palacio+de+los+Navas+Granada" target="_blank">📍</a></td><td>16世纪宫殿改建</td></tr>
+      <tr><td><strong>Casa de la Alcachofa</strong></td><td>Albaicín</td><td>€60–80</td><td><a class="map-link" href="https://maps.google.com/?q=Albaicín+Granada" target="_blank">📍</a></td><td>摩尔风格小民宿</td></tr>
+    </table></div>
+  </div>
+  <div class="hotel-city"><h4>🔵 巴塞罗那 Barcelona（3晚）推荐住Eixample或El Born区</h4>
+    <div class="table-wrap"><table>
+      <tr><th>酒店</th><th>区域</th><th>价格/晚</th><th>地图</th><th>特色</th></tr>
+      <tr><td><strong>Room Mate Pau</strong></td><td>Las Ramblas旁</td><td>€85–115</td><td><a class="map-link" href="https://maps.google.com/?q=Room+Mate+Pau+Hotel+Barcelona" target="_blank">📍</a></td><td>时髦设计，绝佳位置</td></tr>
+      <tr><td><strong>Generator Barcelona</strong></td><td>Gràcia</td><td>€65–85（私人间）</td><td><a class="map-link" href="https://maps.google.com/?q=Generator+Hostel+Barcelona" target="_blank">📍</a></td><td>高端青旅，屋顶酒吧超棒</td></tr>
+    </table></div>
+  </div>
+</div>
+
+<!-- FOOD -->
+<div class="section" id="food">
+  <h2 class="section-title">🍽️ 各城市必吃</h2>
+  <div class="food-grid">
+    <div class="food-card"><h4>🇪🇸 马德里</h4><ul>
+      <li><strong>Gambas al Ajillo</strong> 蒜香大虾</li>
+      <li><strong>Bocadillo de Calamares</strong> 炸鱿鱼三明治€3</li>
+      <li><strong>Churros con Chocolate</strong> San Ginés 24h</li>
+      <li><strong>Vermut</strong> 苦艾酒，午前必喝</li>
+    </ul></div>
+    <div class="food-card" style="border-top-color:#2E7D32"><h4>🇵🇹 里斯本</h4><ul>
+      <li><strong>Pastel de Nata</strong> 蛋挞（Pastéis de Belém原版）</li>
+      <li><strong>Bacalhau</strong> 盐鳕鱼，365种做法</li>
+      <li><strong>Bifanas</strong> 猪肉三明治€2–3</li>
+      <li><strong>Ginjinha</strong> 酸樱桃利口酒€1.5/杯</li>
+    </ul></div>
+    <div class="food-card" style="border-top-color:#E65100"><h4>🇪🇸 塞维利亚</h4><ul>
+      <li><strong>Jamón Ibérico</strong> 伊比利亚火腿</li>
+      <li><strong>Salmorejo</strong> 冷番茄浓汤，配火腿碎</li>
+      <li><strong>Rebujito</strong> 雪利酒+柠檬水</li>
+      <li><strong>El Rinconcillo</strong> 1670年最古老酒吧</li>
+    </ul></div>
+    <div class="food-card" style="border-top-color:#6A1B9A"><h4>🇪🇸 格拉纳达</h4><ul>
+      <li><strong>🍺 免费Tapas！</strong> 点酒必送，越喝越多</li>
+      <li><strong>Piononos</strong> 格拉纳达甜点，奶油卷饼€1</li>
+      <li><strong>Tinto de Verano</strong> 红酒柠檬水</li>
+      <li>Bar Los Diamantes / La Tana 最推荐</li>
+    </ul></div>
+    <div class="food-card" style="border-top-color:#1565C0"><h4>🇪🇸 巴塞罗那</h4><ul>
+      <li><strong>Pa amb Tomàquet</strong> 番茄面包，必点</li>
+      <li><strong>Fideuà</strong> 细面海鲜（比海鲜饭更独特）</li>
+      <li><strong>Cava</strong> 加泰罗尼亚气泡酒</li>
+      <li><strong>Crema Catalana</strong> 焦糖布蕾鼻祖</li>
+    </ul></div>
+    <div class="food-card" style="border-top-color:#5B4FCF"><h4>🇬🇷 雅典（中转快闪）</h4><ul>
+      <li><strong>Spanakopita</strong> 菠菜奶酪派</li>
+      <li><strong>Greek Yogurt+Honey</strong> 希腊酸奶蜂蜜</li>
+      <li><strong>希腊咖啡</strong> Monastiraki露台遥望卫城</li>
+    </ul></div>
+  </div>
+</div>
+
+<!-- TRANSPORT -->
+<div class="section" id="transport">
+  <h2 class="section-title">🚌 城市间交通汇总</h2>
+  <div class="table-wrap"><table>
+    <tr><th>区间</th><th>推荐方式</th><th>时长</th><th>费用/人</th><th>提前量</th></tr>
+    <tr><td><strong>马德里→里斯本</strong></td><td>✈️ Vueling/Iberia</td><td>1h15m</td><td>€45–80</td><td>提前1–2周</td></tr>
+    <tr><td><strong>里斯本→辛特拉</strong></td><td>🚆 Comboios火车</td><td>40min</td><td>€2.30单程</td><td>当天</td></tr>
+    <tr><td><strong>里斯本→塞维利亚</strong></td><td>✈️ Ryanair/TAP <span style="color:var(--red)">⚡直飞！</span></td><td>1h05m</td><td>€20–60</td><td>提前2–4周</td></tr>
+    <tr><td><s>里斯本→塞维利亚大巴</s></td><td><s>大巴（不推荐）</s></td><td><s>6–7h</s></td><td><s>€25–35</s></td><td><s>半天没了</s></td></tr>
+    <tr><td><strong>塞维利亚→格拉纳达</strong></td><td>🚌 ALSA大巴</td><td>3h</td><td>€18–22</td><td>提前3–7天</td></tr>
+    <tr><td><strong>格拉纳达→巴塞罗那</strong></td><td>✈️ Vueling/Ryanair</td><td>1.5h</td><td>€30–80</td><td>提前2–4周</td></tr>
+    <tr><td><strong>巴塞罗那→雅典</strong></td><td>✈️ Aegean/Vueling</td><td>~2.5h</td><td>€60–120</td><td>提前2–4周</td></tr>
+    <tr style="background:#E8F5E9"><td><strong>雅典→上海浦东</strong></td><td>✈️ 吉祥航空 HO1658</td><td>~10.5h</td><td>已购</td><td>6/30 13:45起飞</td></tr>
+  </table></div>
+</div>
+
+<!-- PACKING -->
+<div class="section" id="packing">
+  <h2 class="section-title">🎒 行李清单</h2>
+  <div class="check-grid">
+    <div class="checklist-group"><h4>🔴 证件（最重要）</h4>
+      <div class="check-item"><input type="checkbox" id="c1"><label for="c1">护照（有效期6个月以上）</label></div>
+      <div class="check-item"><input type="checkbox" id="c2"><label for="c2">申根签证（西班牙为主入境国）</label></div>
+      <div class="check-item"><input type="checkbox" id="c3"><label for="c3">护照复印件×2（分开放）</label></div>
+      <div class="check-item"><input type="checkbox" id="c4"><label for="c4">旅行保险单（打印版）</label></div>
+      <div class="check-item"><input type="checkbox" id="c5"><label for="c5">机票/酒店预订确认单</label></div>
+    </div>
+    <div class="checklist-group"><h4>💳 金融</h4>
+      <div class="check-item"><input type="checkbox" id="c6"><label for="c6">Visa/Mastercard信用卡×2（不同银行）</label></div>
+      <div class="check-item"><input type="checkbox" id="c7"><label for="c7">欧元现金€300–400/人（备用）</label></div>
+      <div class="check-item"><input type="checkbox" id="c8"><label for="c8">Revolut境外免手续费卡</label></div>
+    </div>
+    <div class="checklist-group"><h4>👕 衣物（6月最高40°C！）</h4>
+      <div class="check-item"><input type="checkbox" id="c9"><label for="c9">轻薄透气短袖×5–6件</label></div>
+      <div class="check-item"><input type="checkbox" id="c10"><label for="c10">薄长袖×2件（进教堂需覆盖肩膀）</label></div>
+      <div class="check-item"><input type="checkbox" id="c11"><label for="c11">短裤×3条</label></div>
+      <div class="check-item"><input type="checkbox" id="c12"><label for="c12">舒适步行鞋×1双（最重要！）</label></div>
+      <div class="check-item"><input type="checkbox" id="c13"><label for="c13">轻薄外套×1（博物馆/地铁很冷）</label></div>
+      <div class="check-item"><input type="checkbox" id="c14"><label for="c14">泳裤（巴塞罗那海滩）</label></div>
+    </div>
+    <div class="checklist-group"><h4>🧴 防晒健康</h4>
+      <div class="check-item"><input type="checkbox" id="c15"><label for="c15">防晒霜 SPF50+（必须！南欧猛）</label></div>
+      <div class="check-item"><input type="checkbox" id="c16"><label for="c16">太阳镜</label></div>
+      <div class="check-item"><input type="checkbox" id="c17"><label for="c17">帽子</label></div>
+      <div class="check-item"><input type="checkbox" id="c18"><label for="c18">便携小风扇</label></div>
+      <div class="check-item"><input type="checkbox" id="c19"><label for="c19">常用药物（感冒止痛胃药）</label></div>
+      <div class="check-item"><input type="checkbox" id="c20"><label for="c20">创可贴（走路多容易磨脚）</label></div>
+    </div>
+    <div class="checklist-group"><h4>📱 电子</h4>
+      <div class="check-item"><input type="checkbox" id="c21"><label for="c21">手机+充电器（买C/F型插头转换头）</label></div>
+      <div class="check-item"><input type="checkbox" id="c22"><label for="c22">充电宝20000mAh</label></div>
+      <div class="check-item"><input type="checkbox" id="c23"><label for="c23">耳机</label></div>
+    </div>
+    <div class="checklist-group"><h4>📱 App必装</h4>
+      <div class="check-item"><input type="checkbox" id="c24"><label for="c24">Google Maps（下载西班牙/葡萄牙离线图）</label></div>
+      <div class="check-item"><input type="checkbox" id="c25"><label for="c25">Bolt/Uber（叫车）</label></div>
+      <div class="check-item"><input type="checkbox" id="c26"><label for="c26">Google Translate（拍照翻译菜单）</label></div>
+      <div class="check-item"><input type="checkbox" id="c27"><label for="c27">WhatsApp（欧洲人的微信）</label></div>
+      <div class="check-item"><input type="checkbox" id="c28"><label for="c28">TheFork（欧洲订餐App）</label></div>
+    </div>
+  </div>
+</div>
+
+<!-- TIPS -->
+<div class="section" id="tips">
+  <h2 class="section-title">⚠️ 旅行注意事项</h2>
+  <div class="tips-grid">
+    <div class="tip-card"><h4>🛡️ 安全防盗</h4><ul>
+      <li>巴塞罗那兰布拉大道+地铁扒手猖獗</li>
+      <li>包包放前面，手机不放后裤袋</li>
+      <li>贵重物品分散放置</li>
+      <li>晚上11点后背街小巷要小心</li>
+    </ul></div>
+    <div class="tip-card"><h4>☀️ 气候应对</h4><ul>
+      <li>塞维利亚/格拉纳达6月可达40°C+</li>
+      <li>中午13:30–16:30务必午休避暑</li>
+      <li>里斯本约25°C最舒适</li>
+      <li>巴塞罗那约27°C宜人</li>
+    </ul></div>
+    <div class="tip-card"><h4>🕐 作息时间</h4><ul>
+      <li>午餐13:30–15:30（提前去没开门）</li>
+      <li>晚餐21:00–23:00（20点前没人）</li>
+      <li>很多博物馆周一关门！</li>
+      <li>商店14:00–17:00休息</li>
+    </ul></div>
+    <div class="tip-card"><h4>💰 省钱技巧</h4><ul>
+      <li>普拉多/索菲亚王后平日18:00后免费</li>
+      <li>热罗尼莫斯修道院周日10点前免费</li>
+      <li>格拉纳达：点酒送tapas，越喝越多！</li>
+      <li>矿泉水超市买€0.5，餐厅€2–3</li>
+    </ul></div>
+    <div class="tip-card"><h4>📋 签证</h4><ul>
+      <li>中国公民需申根签证</li>
+      <li>主入境国选西班牙（天数最多）</li>
+      <li>建议提前6–8周申请</li>
+      <li>景点预订单可作辅助材料</li>
+    </ul></div>
+    <div class="tip-card"><h4>🌐 实用</h4><ul>
+      <li>欧洲插座C/F型，买转换头</li>
+      <li>境外刷卡推荐Revolut或招行全币卡</li>
+      <li>Bolt比路边打车便宜30%</li>
+      <li>提前下载Google Maps离线图</li>
+    </ul></div>
+  </div>
+</div>
+
+<!-- BUDGET -->
+<div class="section" id="budget">
+  <h2 class="section-title">💰 预算汇总</h2>
+  <div class="table-wrap"><table>
+    <tr><th>项目</th><th>每人预算（14晚）</th><th>约人民币</th></tr>
+    <tr><td>住宿（14晚，€65/晚÷2）</td><td>€455</td><td>¥3,640</td></tr>
+    <tr><td>餐饮（€30/天×14）</td><td>€420</td><td>¥3,360</td></tr>
+    <tr><td>景点门票（阿尔罕布拉、圣家堂等）</td><td>€180</td><td>¥1,440</td></tr>
+    <tr><td>城市内交通（地铁/公交/打车）</td><td>€80</td><td>¥640</td></tr>
+    <tr><td>城市间交通（大巴+廉航+火车）</td><td>€160</td><td>¥1,280</td></tr>
+    <tr><td>体验（弗拉明戈/Hammam/Fado）</td><td>€100</td><td>¥800</td></tr>
+    <tr><td>购物/纪念品</td><td>€200</td><td>¥1,600</td></tr>
+    <tr><td>杂费/应急</td><td>€100</td><td>¥800</td></tr>
+    <tr class="budget-total"><td>不含机票小计</td><td>≈ €1,695</td><td>≈ ¥13,560</td></tr>
+    <tr><td>回程机票（BCN→ATH→PVG）</td><td>€400–550</td><td>¥3,200–4,400</td></tr>
+    <tr class="budget-total"><td>每人合计（含回程）</td><td>≈ €2,100–2,250</td><td>≈ ¥16,800–18,000</td></tr>
+  </table></div>
+  <div class="tip-box">✅ 人均预算2万人民币完全够用，还有余量！格拉纳达的免费tapas帮你省不少 🍺</div>
+</div>
+
+<footer>
+  <p>🇪🇸 马德里·里斯本·辛特拉·塞维利亚·格拉纳达·巴塞罗那 🇬🇷 雅典中转 · 2026年6月</p>
+  <p style="margin-top:6px">攻略制作：2026年5月 · 价格均为参考价，出行前请再次确认 · Google Maps链接在浏览器中打开最佳</p>
+</footer>
+
+<script>
+function toggleDay(h){const b=h.nextElementSibling,t=h.querySelector('.day-toggle'),o=b.classList.contains('open');b.classList.toggle('open',!o);t.classList.toggle('open',!o)}
+function switchPlan(tab,type,id){const c=tab.closest('.day-body');c.querySelectorAll('.plan-tab').forEach(t=>t.classList.remove('active'));c.querySelectorAll('.plan-content').forEach(p=>p.classList.remove('active'));tab.classList.add('active');const tgt=c.querySelector('#'+id+'-'+type);if(tgt)tgt.classList.add('active')}
+document.addEventListener('DOMContentLoaded',()=>{const f=document.querySelector('.day-header');if(f)toggleDay(f)})
+</script>
+</body>
+</html>
